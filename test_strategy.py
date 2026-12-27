@@ -46,7 +46,7 @@ class StrategyTests(unittest.TestCase):
 
     def test_chunks_under_cap(self):
         chunks = chunk_orders(45000, 100000)
-        self.assertTrue(all(abs(c) <= 18000 + 1e-9 for c in chunks))
+        self.assertTrue(all(abs(c) <= 9000 + 1e-9 for c in chunks))
         self.assertAlmostEqual(sum(chunks), 45000, places=6)
         self.assertEqual(chunk_orders(0, 100000), [])
 
