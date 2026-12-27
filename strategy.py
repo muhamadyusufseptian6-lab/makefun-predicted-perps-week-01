@@ -25,7 +25,7 @@ GROSS_TARGET = 1.20       # sum |weight| target, fraction of equity
 GROSS_CAP = 1.40
 NET_CAP = 1.00
 PER_SYMBOL_CAP = 0.45
-CHUNK_FRAC = 0.18         # one order opens/adds at most 18% of equity (venue cap 25%)
+CHUNK_FRAC = 0.09         # one order opens/adds at most 9% of equity (venue cap 25%)
 REBALANCE_BAND = 0.03     # ignore target deltas under 3% of equity
 
 
