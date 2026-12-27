@@ -4,7 +4,7 @@ Runs one cycle per invocation (cron-friendly) against https://api.predicted.gg.
 Prices come from Coinbase public spot candles for the same seven bases
 (predicted.gg serves no quotes); orders go only to <BASE>-PERP.HYPERLIQUID
 with asset_class "crypto", tagged mf1.<commit8>.<n>, chunked to at most
-18% of equity per order (venue cap is 25%).
+9% of equity per order (venue cap is 25%).
 
 Environment (never commit keys):
   CT_API_KEY              agent API key, or
@@ -39,7 +39,7 @@ from strategy import PERP, REBALANCE_BAND, SYMBOLS, chunk_orders, compute_weight
 API = os.environ.get("PREDICTED_API_URL", "https://api.predicted.gg").rstrip("/")
 UA = "Mozilla/5.0 (petir-perps-lockstep)"
 QTY_INC = {"BTC": 0.00001, "ETH": 0.0001, "HYPE": 0.01, "NEAR": 0.1,
-           "SOL": 0.01, "XRP": 0.01, "ZEC": 0.001}
+           "SOL": 0.01, "XRP": 1.0, "ZEC": 0.01}
 RACE_END = datetime(2027, 1, 2, 23, 48, tzinfo=timezone.utc)
 START_EQUITY = 100000.0
 
