@@ -25,7 +25,7 @@ A coin only earns real size when three independent lenses agree:
 
 The three weight vectors are averaged and scaled to about 1.2x gross
 (per-symbol cap 45% of equity, net cap 100%, every order chunked to at most
-18% of equity under the venue's 25% per-order cap).
+9% of equity under the venue's 25% per-order cap).
 
 MPPM(gamma=10) punishes one bad UTC day far more than it rewards one good
 day, so the book is wrapped in **daily locks**: flatten and sit out the rest
